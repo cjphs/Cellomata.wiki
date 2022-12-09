@@ -17,14 +17,18 @@ dead, alive
 black, white
 ```
 
-## Transitions
+## Rules
 
-### Examples:
-Suppose we already defined some states called state0, state1, state2. State0 becomes State1 if there are other state1 cells nearby. If there are no state1 cells nearby, and if there are state2 cells nearby, state
+Each cell state can have rules associated with it. These define what happens to the cell in the next iteration of the automaton. Here's an example of how a rule may be defined:
 
 ```
-state0 becomes:
-state1 if state1 nearby
-state2 if state2 nearby
-state0 otherwise.
+Dead becomes:
+Alive if 3*Alive nearby
+Dead otherwise.
 ```
+
+### Locality arguments
+- `nearby` - 
+- Directional:
+-- `left`, `right` to check the cells to the left and right of the current cell respectively
+-- `above`, `below` etc
