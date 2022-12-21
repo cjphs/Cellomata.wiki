@@ -32,3 +32,13 @@ Dead otherwise.
 - Directional:
 -- `left`, `right` to check the cells to the left and right of the current cell respectively
 -- `above`, `below` etc
+
+### Probabilities
+
+## Variables
+
+## Simulator arguments
+`@width <integer>` number of cells along the grid's width 
+`@height <integer>` number of cells along the grid's height
+`@wrap <true/false>` whether or not the grid wraps around itself (i.e. cells along the right edge interact with cells on the left edge)
+`@colors <color for state 1>, <color for state 2>, <color for state 3>, ...`
