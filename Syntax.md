@@ -36,6 +36,28 @@ Dead otherwise.
 ### Probabilities
 
 ## Variables
+For locality counts & probabilities, variables can be used instead.
+
+For example, if we have states [Zero, A, B, C], and we want a cell with the state Zero to have the state of which there are at least 5 instances around the cell, we write: 
+```
+Zero becomes:
+One if >4*One nearby
+Two if >4*Two nearby
+Three if >4*Three nearby
+Zero otherwise.
+```
+
+can be simplified into:
+```
+x = 4
+
+Zero becomes:
+One if >t*One nearby
+Two if >t*Two nearby
+Three if >t*Three nearby
+Zero otherwise.
+```
+
 
 ## Simulator arguments
 `@width <integer>` number of cells along the grid's width  
