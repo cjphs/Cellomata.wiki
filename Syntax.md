@@ -39,7 +39,6 @@ Dead otherwise.
 
 ## Simulator arguments
 `@width <integer>` number of cells along the grid's width  
-
 `@height <integer>` number of cells along the grid's height
 
 `@wrap <true/false>` whether or not the grid wraps around itself (i.e. cells along the right edge interact with cells on the left edge)   
