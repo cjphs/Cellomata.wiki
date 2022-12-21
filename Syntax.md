@@ -58,6 +58,19 @@ Three if >t*Three nearby
 Zero otherwise.
 ```
 
+Similarly for probabilities:
+
+```
+p = 0.25
+
+Zero becomes:
+One with chance p 
+Two with chance p
+Three with chance p
+Four otherwise.
+
+# Zero becomes any of the other states with chance 1/4.
+```
 
 ## Simulator arguments
 `@width <integer>` number of cells along the grid's width  
